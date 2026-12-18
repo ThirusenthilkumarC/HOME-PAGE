@@ -143,6 +143,8 @@ Open `index.html` in your browser or use the **VS Code Live Server** extension.
 
 No build tools are required for a basic HTML, CSS, and JavaScript implementation.
 <br>
+<hr>
+
 ## 🗺️ What's Next?
 
 - [x] Initial homepage structure
