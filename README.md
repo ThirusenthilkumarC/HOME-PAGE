@@ -142,7 +142,7 @@ A new perspective on modern web design.
 Open `index.html` in your browser or use the **VS Code Live Server** extension.
 
 No build tools are required for a basic HTML, CSS, and JavaScript implementation.
-
+<br>
 ## 🗺️ What's Next?
 
 - [x] Initial homepage structure
