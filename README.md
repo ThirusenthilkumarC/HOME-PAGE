@@ -139,6 +139,43 @@ A new perspective on modern web design.
 
 ```bash
 # Clone your repository
+Open `index.html` in your browser or use the **VS Code Live Server** extension.
+
+No build tools are required for a basic HTML, CSS, and JavaScript implementation.
+
+## 🗺️ What's Next?
+
+- [x] Initial homepage structure
+- [x] Frontend development
+- [x] Modern visual design direction
+- [x] Responsive layout planning
+- [ ] More interactive animations
+- [ ] Dark / light theme toggle
+- [ ] Improved mobile navigation
+- [ ] Accessibility enhancements
+- [ ] Website deployment
+
+<div align="center">
+
+## 👨‍💻 Developer
+
+### Thirusenthilkumar C
+**Frontend Developer · Full Stack Developer · UI/UX Designer**
+
+<br/>
+
+### ⭐ LIKE THE PROJECT?
+Drop a ⭐ on the repository and support the journey!
+
+<br/>
+
+💜 Made with passion by **Thirusenthilkumar C**
+
+<br/>
+
+🔗 **Live at:** [https://thirusenthilkumarc.github.io/HOME-PAGE/](https://thirusenthilkumarc.github.io/HOME-PAGE/)
+
+</div>
 git clone [https://github.com/ThirusenthilkumarC/HOME-PAGE.git](https://github.com/ThirusenthilkumarC/HOME-PAGE.git)
 
 # Navigate to the project
