@@ -143,33 +143,3 @@ git clone [https://github.com/ThirusenthilkumarC/HOME-PAGE.git](https://github.c
 
 # Navigate to the project
 cd HOME-PAGE
-
-🗺️ What's Next?
-[x] Initial homepage structure
-
-[x] Frontend development
-
-[x] Modern visual design direction
-
-[x] Responsive layout planning
-
-[ ] More interactive animations
-
-[ ] Dark / light theme toggle
-
-[ ] Improved mobile navigation
-
-[ ] Accessibility enhancements
-
-[ ] Website deployment
-
-👨‍💻 Developer
-Thirusenthilkumar C
-Frontend Developer · Full Stack Developer · UI/UX Designer
-
-⭐ LIKE THE PROJECT?
-Drop a ⭐ on the repository and support the journey!
-
-💜 Made with passion by Thirusenthilkumar C
-
-🔗 Live at: https://thirusenthilkumarc.github.io/HOME-PAGE/
