@@ -1,3 +1,5 @@
+<hr>
+
 <div align="center">
 
 # 🏠 HOME PAGE | Next-Gen Web Experience
