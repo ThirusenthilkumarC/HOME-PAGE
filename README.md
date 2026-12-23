@@ -1,4 +1,3 @@
-# 🏠 HOME PAGE | Next-Gen Web Experience
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=250&text=HOME%20PAGE&fontSize=75&fontColor=00F5FF&stroke=8B5CF6&strokeWidth=2&animation=fadeIn&color=0:020617,50:172554,100:581C87" width="100%" alt="Animated Home Page Banner" />
 
