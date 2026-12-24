@@ -162,7 +162,7 @@ No build tools are required for a basic HTML, CSS, and JavaScript implementation
 
 ### Thirusenthilkumar C
 **Frontend Developer · Full Stack Developer · UI/UX Designer**
-
+<hr>
 <br/>
 
 ### ⭐ LIKE THE PROJECT?
