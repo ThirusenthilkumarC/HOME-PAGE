@@ -27,7 +27,7 @@ A modern • responsive • interactive homepage built for the next generation o
 
 </div>
 
----
+
 
 ## 🌌 The Vision Behind The Design
 
