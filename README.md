@@ -123,6 +123,9 @@ This project explores the combination of elegant layouts, glowing neon accents, 
 
 ## 📸 Project Showcase
 
+
+
+
 <div align="center">
 
 <img src="./screenshots/home-page.png" width="100%" alt="Home Page Website Preview" />
@@ -155,6 +158,10 @@ No build tools are required for a basic HTML, CSS, and JavaScript implementation
 - [ ] Improved mobile navigation
 - [ ] Accessibility enhancements
 - [ ] Website deployment
+
+
+
+
 
 <div align="center">
 
