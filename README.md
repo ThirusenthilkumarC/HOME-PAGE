@@ -169,16 +169,16 @@ No build tools are required for a basic HTML, CSS, and JavaScript implementation
 
 ### Thirusenthilkumar C
 **Frontend Developer · Full Stack Developer · UI/UX Designer**
-<br/>
+<br>
 
 ### ⭐ LIKE THE PROJECT?
 Drop a ⭐ on the repository and support the journey!
 
-<br/>
+<br>
 
 💜 Made with passion by **Thirusenthilkumar C**
 
-<br/>
+<br>
 
 🔗 **Live at:** [https://thirusenthilkumarc.github.io/HOME-PAGE/](https://thirusenthilkumarc.github.io/HOME-PAGE/)
 
