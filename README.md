@@ -24,6 +24,7 @@
 
 <!-- Project Meta Badges -->
 [![Created by Thiru C](https://img.shields.io/badge/CREATED%20BY-Thiru%20C-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ThirusenthilkumarC)
+[![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-GitHub%20Pages-00F5FF?style=for-the-badge&logo=githubpages&logoColor=black)](https://thirusenthilkumarc.github.io/HOME-PAGE/)
 ![Neon Design](https://img.shields.io/badge/DESIGN-NEON%20EDITION-06B6D4?style=for-the-badge&logo=sparkles&logoColor=white)
 ![Project Status](https://img.shields.io/badge/STATUS-IN%20PROGRESS-22C55E?style=for-the-badge&logo=statuspage&logoColor=white)
 
@@ -35,7 +36,7 @@
 </div>
 
 <!-- Animated Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:00F5FF,100:020617&height=3" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:00F5FF,100:020617&height=3" width="100%" alt="Neon Divider" />
 
 ## 🌌 The Vision Behind The Design
 
