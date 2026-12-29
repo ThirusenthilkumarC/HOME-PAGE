@@ -87,8 +87,6 @@ This project explores the combination of elegant layouts, glowing neon accents, 
 HOME-PAGE/
 ├── index.html      # Main homepage structure
 └── README.md       # Project documentation
-<br>
-<hr>
 
 
 🚀 Getting Started
