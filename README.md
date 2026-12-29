@@ -87,3 +87,26 @@ This project explores the combination of elegant layouts, glowing neon accents, 
 HOME-PAGE/
 ├── index.html      # Main homepage structure
 └── README.md       # Project documentation
+<br>
+<hr>
+
+
+🚀 Getting Started
+To run this project locally on your machine:
+
+Clone the repository
+
+Bash
+git clone [https://github.com/ThirusenthilkumarC/HOME-PAGE.git](https://github.com/ThirusenthilkumarC/HOME-PAGE.git)
+Open the folder
+
+Bash
+cd HOME-PAGE
+Run the project
+
+Simply open index.html in your browser (or use the Live Server extension in VS Code).
+
+👨‍💻 Developer
+Thirusenthilkumar C
+
+Building creative, modern & interactive web experiences.
