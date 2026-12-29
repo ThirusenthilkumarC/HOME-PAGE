@@ -31,9 +31,11 @@
 <br/>
 
 <!-- Quick Navigation -->
-[🌌 Vision](#-the-vision-behind-the-design) • [✨ Features](#-features) • [🛠️ Tech Stack](#%EF%B8%8F-tech-stack) • [🚀 Getting Started](#-getting-started) • [👨‍💻 Developer](#-developer)
+[🌌 Vision](#-the-vision-behind-the-design) • [✨ Features](#-features) • [🛠️ Tech Stack](#%EF%B8%8F-tech-stack) • [📂 Structure](#-project-structure) • [🚀 Getting Started](#-getting-started) • [👨‍💻 Developer](#-developer)
 
 </div>
+
+<br/>
 
 <!-- Animated Divider -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:00F5FF,100:020617&height=3" width="100%" alt="Neon Divider" />
@@ -45,9 +47,13 @@ This project explores the combination of elegant layouts, glowing neon accents, 
 
 > ✨ *“Great design captures attention. Great experiences make people stay.”*
 
+<div align="center">
+
 | 🎨 Creative | ⚡ Interactive | 📱 Responsive |
 | :---: | :---: | :---: |
 | Modern neon aesthetics & clean UI | Smooth hover & scroll animations | Adapts cleanly to every screen size |
+
+</div>
 
 ---
 
