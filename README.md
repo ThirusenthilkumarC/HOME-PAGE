@@ -1,5 +1,4 @@
 <hr>
-<hr>
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00CC,50:7B2FFF,100:00D4FF&height=180&section=header&text=HOME%20PAGE&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Next-Gen%20Web%20Experience%20%7C%20Neon%20Edition&descAlignY=60&descSize=16"/>
